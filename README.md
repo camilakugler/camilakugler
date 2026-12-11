@@ -1,6 +1,6 @@
 # Camila Kugler
 
-**`Junior Data Analyst`**
+**`Data Analyst Intern`**
 
 My name is Camila Kugler Azevedo, and I am from São Paulo, Brazil. I am currently pursuing a Bachelor's degree in Computer Science and have completed my Data Analysis training at TripleTen, where I developed hands-on projects using Python, SQL, Pandas, NumPy, statistics, and data visualization, with a focus on solving business problems and supporting data-driven decision-making.
 
