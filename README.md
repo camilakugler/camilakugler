@@ -107,3 +107,14 @@ I am interested in technology, data analysis, and building data-driven solutions
     style="padding-right: 10px;" 
     src="https://github-stats-extended.vercel.app/api?username=camilakugler&theme=slateorange&show_icons=true&include_all_commits=true"
 />
+
+<br clear="all">
+<br>
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/camilakugler" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="victoriavalderano" height="30" width="40" /></a>
+<a href="https://fb.com/camilakugler" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="victoriavalderano" height="30" width="40" /></a>
+<a href="https://instagram.com/camilakugler" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="victoriavalderano" height="30" width="40" /></a>
+<a href="https://discord.gg/camila_ka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="victoriavalderano" height="30" width="40" /></a>
+</p>
